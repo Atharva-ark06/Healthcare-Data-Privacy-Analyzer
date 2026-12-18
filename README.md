@@ -1,4 +1,4 @@
-# Healthcare Data Privacy Analyzer
+# Healthcare Data Privacy Analyzer 
 
 **Privacy-preserving release of healthcare microdata**
 
